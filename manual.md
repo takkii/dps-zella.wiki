@@ -1,6 +1,6 @@
 ### dps-zella
 
-> DENOPS_VERSION : https://deno.land/x/denops_std@v6.4.0/mod.ts
+> DENOPS_VERSION : https://deno.land/x/denops_std@v6.5.1
 
 #### Settings are required, Example / Windows 11 use Scoop
 
